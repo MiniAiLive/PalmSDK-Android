@@ -8,6 +8,11 @@ only an opaque encrypted template is stored.
 **Package:** `ai.tensormedical.palmid.sdk`
 **Delivery:** `palmid-sdk-release.aar` (ships with the models and native runtime bundled in)
 
+## Quick start
+
+- [ ] Download the [Latest Full Code SDK (recommended)](https://drive.google.com/file/d/1ots3DOmypZFWfG8YsHPnZDHBgeQ0KwzI/view?usp=drive_link).
+- [ ] Download the [Latest APK demo](https://drive.google.com/file/d/1F-RXpVtvs06suQ928MLl8su9ENx0fT0K/view?usp=sharing).
+
 ---
 
 ## 1. Requirements
